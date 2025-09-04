@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Exemplo position: sticky</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Sticky dentro de um container com altura limitada */
+  .container {
+    height: 300px;
+    overflow-y: scroll;
+    border: 2px solid #333;
+    margin: 20px;
+    padding: 10px;
+  }
+
+  .sticky-box {
+    position: sticky;
+    top: 0;
+    background: #ffd700;
+    padding: 10px;
+    font-weight: bold;
+    border: 1px solid #aaa;
+  }
+
+  .content {
+    height: 600px; /* Conteúdo longo para rolar */
+    background: linear-gradient(180deg, #f0f0f0 0%, #ccc 100%);
+    margin-top: 10px;
+  }
+
+  /* Sticky sem container (dentro do body) */
+  .sticky-body {
+    position: sticky;
+    top: 0;
+    background: #90ee90;
+    padding: 10px;
+    font-weight: bold;
+    border: 1px solid #0a0;
+  }
+
+  .page-content {
+    height: 1500px; /* Conteúdo longo da página para rolar */
+    padding: 10px;
+  }
+</style>
+</head>
+<body>
+
+<h2>Sticky dentro de container com scroll</h2>
+<div class="container">
+  <div class="sticky-box">Sticky aqui (gruda dentro do container)</div>
+  <div class="content">
+    Conteúdo do container<br />
+    Role para ver o sticky funcionando dentro do container.
+  </div>
+</div>
+
+<hr />
+
+<h2>Sticky no body (sem container com scroll)</h2>
+<div class="sticky-body">Sticky aqui (gruda no topo da tela)</div>
+<div class="page-content">
+  Conteúdo da página<br />
+  Role para ver o sticky no topo da página.
+</div>
+
+</body>
+</html>

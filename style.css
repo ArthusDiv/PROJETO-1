@@ -1,0 +1,93 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+}
+
+main{
+    height: 100vh;
+    width: 100vw;
+}
+
+.section-left{
+    display: inline-block;
+    width: 60vw;
+    position: relative;
+    top: 40%;
+    left: 10%;
+
+    
+    
+}
+
+.section-right{
+    width: 40vw;
+    height: 100vh;
+    background-color: rgba(93, 93, 125, 0.16);
+    display: inline-block;
+    position: absolute;
+    
+}
+
+h1{
+    color:#5D5D7D;
+    font-weight: 400;
+    font-size: 70px;
+    line-height: 80px;
+    width: 35%;
+    
+}
+
+p{
+    color: #5D5D7D;
+    opacity: 0.6;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 48px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    width: 47%;
+    
+}
+
+button{
+    background:#9499EA;
+    width: 269px;
+    height: 62px;
+    border: none;
+    border-radius: 30px;
+
+    font-size: 24px;
+    color: #ffffff;
+    cursor: pointer;
+
+}
+
+img{
+    width: 455px;
+    height: 561px;
+    position: relative;
+    top: 20%;
+    right: 17%;
+}
+
+header{
+    font-weight: 400;
+    font-size: 28px;
+    color: #5D5D7D;
+    position: relative;
+    top: 1%;
+    left: 5%;
+    cursor: pointer;
+    
+}
+
+.a1{
+    margin-right: 41px;
+}
+
+.a2{
+    margin-right: 41px;
+    opacity: 40%;
+}
